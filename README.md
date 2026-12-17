@@ -4,7 +4,7 @@ Frontend-only project. HTML, CSS, vanilla JS, Bootstrap 5. No build step.
 
 ## Run
 
-🔗 **[Live (GitHub Pages)](https://bernardu47.github.io/Frontend-Portfolio/)**
+🔗 **[Live (GitHub Pages)](https://bernardu47.github.io/Personal-Portfolio/)**
 
 ## Security notes
 
