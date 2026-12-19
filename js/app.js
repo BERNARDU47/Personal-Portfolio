@@ -17,7 +17,7 @@ const PROJECTS = [
     title: "Atelier Store",
     category: "ui",
     blurb: "A curated e-commerce storefront with product filtering, a quick-view modal, a slide-out cart drawer, and a demo checkout flow. Built with HTML, CSS, vanilla JS, and Bootstrap 5.",
-    image: "assets/img/atelier-store.png",
+    image: "assets/img/atelier-store.webp",
     liveUrl: "https://bernardu47.github.io/atelier-store/",
     codeUrl: "https://github.com/BERNARDU47/atelier-store"
   },
@@ -25,7 +25,7 @@ const PROJECTS = [
     title: "CineVerse",
     category: "ui",
     blurb: "A movie discovery app with genre filters, sorting, a detail modal with tabs, a watchlist drawer, and a dark/light theme toggle. Pure vanilla JS + Bootstrap 5.",
-    image: "assets/img/cineverse.png",
+    image: "assets/img/cineverse.webp",
     liveUrl: "https://bernardu47.github.io/CineVerse/",
     codeUrl: "https://github.com/BERNARDU47/CineVerse"
   }
